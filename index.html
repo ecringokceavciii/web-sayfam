@@ -4,6 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Merhaba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap">
   <style>
     :root {
       color-scheme: light dark;
@@ -13,6 +16,8 @@
       --line: #b5cbe0;
       --accent: #17694a;
       --on-accent: #ffffff;
+      --font-fun: "Baloo 2", "Comic Sans MS", system-ui, sans-serif;
+      --font-body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -31,8 +36,11 @@
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+      font: 1.0625rem/1.6 var(--font-body);
     }
+    header strong, nav, h1, h2, h3, .button { font-family: var(--font-fun); }
+    header strong { font-size: 1.35rem; font-weight: 800; }
+    nav { font-weight: 500; font-size: 1.125rem; }
     header, main, footer {
       max-width: 44rem;
       margin: 0 auto;
@@ -53,8 +61,8 @@
     h1 {
       margin: 0 0 1rem;
       font-size: clamp(2.25rem, 8vw, 3.5rem);
+      font-weight: 800;
       line-height: 1.1;
-      letter-spacing: -.02em;
     }
     .intro p { max-width: 34rem; margin: 0 0 1.75rem; color: var(--muted); font-size: 1.2rem; }
     .button {
@@ -63,15 +71,16 @@
       border-radius: .4rem;
       background: var(--accent);
       color: var(--on-accent);
-      font-weight: 600;
+      font-size: 1.125rem;
+      font-weight: 700;
       text-decoration: none;
     }
     .button:hover { filter: brightness(1.1); }
 
     section { padding: 2.5rem 0; border-top: 1px solid var(--line); }
     section.intro { border-top: 0; }
-    h2 { margin: 0 0 .75rem; font-size: 1.5rem; line-height: 1.25; }
-    h3 { margin: 1.5rem 0 .25rem; font-size: 1.0625rem; }
+    h2 { margin: 0 0 .75rem; font-size: 1.75rem; font-weight: 700; line-height: 1.25; }
+    h3 { margin: 1.5rem 0 .25rem; font-size: 1.25rem; font-weight: 700; }
     section p { margin: 0; }
     footer { padding-block: 1.5rem 3rem; color: var(--muted); font-size: .9375rem; }
 
